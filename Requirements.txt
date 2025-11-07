@@ -1,0 +1,8 @@
+chromadb
+ollama
+rank-bm25
+streamlit
+plotly
+networkx
+matplotlib
+numpy
