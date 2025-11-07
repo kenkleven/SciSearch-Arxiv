@@ -24,7 +24,7 @@ pip install --upgrade pip
 
 ### 2. Cloner le projet
 ```bash
-git clone https://github.com/ton-pseudo/SciSearch-Arxiv.git
+git clone https://github.com/kenkleven/SciSearch-Arxiv.git
 cd SciSearch-Arxiv
 ```
 
